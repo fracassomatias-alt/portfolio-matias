@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background-image: url("pared-cemento.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.tarjeta-menu {
+  justify-content: space-between;
+  margin: 30px auto;
+  padding: 1rem 2rem;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 30%);
+  display: flex;
+}
+
+.linea {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 1rem;
+}
+
+.nav-titulo {
+  border-radius: 15px;
+  padding: 20px 40px;
+  background-color: hsl(10, 6%, 85%);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 30%);
+}
+
+.navlink {
+  text-decoration: none;
+  color: hsl(10, 6%, 65%);
+}
+.foto {
+  display: block;
+  border-radius: 50px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 30%);
+  margin: auto;
+}
+
+.matias {
+  text-align: center;
+  font-weight: medium;
+  margin: 50px;
+}
+
+.aprendiendo {
+  margin: 1rem;
+}
+.about-card {
+  text-align: center;
+  margin: 2rem;
+}
+
+.texto-sutil {
+  color: hsl(0, 0%, 0%);
+}
+
+.flex {
+  display: flex;
+}
+
+.gap-2 {
+  gap: 1rem;
+}
+
+.subtitulo {
+  font-size: 1.25rem;
+  font-weight: medium;
+  text-transform: uppercase;
+  margin: 3rem 1rem;
+}
+
+.subtitulo-h2 {
+  margin: 0rem 0rem 1rem 0rem;
+}
+
+.mb-md {
+  margin-bottom: 20px;
+}
+
+ul {
+  list-style-type: none;
+}
+
+#lista-habilidades {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.habilidad {
+  border: 1px solid #d5d5d5;
+  border-radius: 50px;
+  padding: 8px 15px;
+  background-color: white;
+  color: #333;
+  font-size: 14px;
+}
+
+#lista-proyectos {
+  display: flex;
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+
+.proyecto {
+  border: 1px solid #d5d5d5;
+  border-radius: 6px;
+  padding: 18px 16px;
+  background-color: white;
+  color: #222;
+}
+
+.tarjeta-fina {
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(196, 185, 157, 0.263);
+  max-width: 35rem;
+  margin: 40px auto;
+  padding: 50px;
+  background: rgba(255, 255,255, 0.20);
+  backdrop-filter: blur(4px);
+
+}
+
+.social {
+  color: hsl(0, 0%, 40%);
+  text-decoration: none;
+  border: 2px solid black;
+  border-radius: 50px;
+  padding: 1rem 2rem;
+  background-color: hsl(0, 1%, 79%);
+  align-self: flex-start;
+}
+
+.redes {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+button {
+  color: aliceblue;
+  background-color: hsl(0, 0%, 0%);
+  border: 2px solid black;
+  border-radius: 80px;
+  padding: 10px;
+}

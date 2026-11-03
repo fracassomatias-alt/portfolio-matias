@@ -1,0 +1,78 @@
+console.log("hello world");
+
+const titulo = document.querySelector("h1");
+console.log(titulo.innerText, "(El titulo original)");
+
+titulo.innerText = "Aprendiendo javascript";
+console.log(titulo.innerText, "(El titulo cambiado)");
+
+const btnNav = document.querySelector("#btn-nav");
+btnNav.addEventListener("click", function () {
+  console.log("saludo desde el boton");
+  titulo.innerText = "Desarrollador en progreso";
+});
+
+const inputPaginas = document.querySelector("#input-paginas");
+const btnCotizar = document.querySelector("#btn-cotizar");
+const resultadoCotizar = document.querySelector("#resultado-cotizar");
+
+btnCotizar.addEventListener("click", function () {
+  const precioBase = 100;
+  const paginas = Number(inputPaginas.value);
+  const total = paginas * precioBase;
+  resultadoCotizar.innerText = `un sitio de ${paginas} pagina(s) te cuesta ${total} dolares`;
+});
+
+const habilidades = ["python", "javascript", "html", "css"];
+console.log(`todo lo que estoy aprendiendo ${habilidades}`);
+
+habilidades.forEach((habilidad) => {
+  console.log(habilidad);
+});
+
+const contenedorHabilidades = document.querySelector("#lista-habilidades");
+habilidades.forEach((habilidad) => {
+  const itemLi = document.createElement("li");
+  itemLi.textContent = habilidad;
+  itemLi.classList.add("habilidad");
+  contenedorHabilidades.appendChild(itemLi);
+});
+
+const proyectos = [
+  { titulo: "Mi Portfolio", descripcion: "Proyecto de aprendizaje" },
+  { titulo: "Proyecto s-89", descripcion: "Proyecto de aprendizaje" },
+  { titulo: "Clinica", descripcion: "Proyecto de aprendizaje" },
+];
+
+const contenedorProyectos = document.querySelector("#lista-proyectos");
+
+proyectos.forEach((proyecto) => {
+  const article = document.createElement("article");
+  const titulo = document.createElement("h3");
+  const parrafo = document.createElement("p");
+  titulo.textContent = proyecto.titulo;
+  parrafo.textContent = proyecto.descripcion;
+  article.appendChild(titulo);
+  article.appendChild(parrafo);
+  article.classList.add("proyecto");
+  contenedorProyectos.appendChild(article);
+});
+
+const redes = [
+  { titulo: "tiktok", enlace: "tiktok.com" },
+  { titulo: "facebook", enlace: "facebook.com" },
+  { titulo: "whatsapp", enlace: "whatsapp.com" },
+  { titulo: "instagram", enlace: "instagram.com" },
+];
+
+const contenedorRedes = document.querySelector("#lista-redes");
+
+redes.forEach((red) => {
+  const itemLi = document.createElement("li");
+  const itemA = document.createElement("a");
+  itemA.textContent = red.titulo;
+  itemA.setAttribute("href", `https://${red.enlace}`);
+  itemLi.appendChild(itemA);
+  itemA.classList.add("social");
+  contenedorRedes.appendChild(itemLi);
+});

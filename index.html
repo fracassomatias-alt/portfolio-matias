@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="tarjeta-menu">
+      <h2 class="nav-titulo">Matias Fracasso</h2>
+      <nav>
+        <ul class="linea">
+          <li>
+            <a class="navlink" href="#acerca-de-mi">Acerca de Mi</a>
+          </li>
+          <li>
+            <a class="navlink" href="#comunicacion" target="_self"
+              >Datos de Comunicacion</a
+            >
+          </li>
+          <li>
+            <a class="navlink" href="#redes" target="_self">Mis Redes</a>
+          </li>
+
+          <li>
+            <a class="navlink" href="proyecto" target="_self">main.py</a>
+          </li>
+        </ul>
+      </nav>
+      <button id="btn-nav">click aqui</button>
+    </header>
+    <section>
+      <h1 class="matias">Desarrollador en progreso</h1>
+      <h2 class="subtitulo">Desarrollador en Formacion | Python & Web</h2>
+      <p class="aprendiendo">
+        "Aprendiendo Programacion con el objetivo de desarrollar soluciones
+        utiles para medianos y pequeños negocios"
+      </p>
+    </section>
+
+    <section>
+      <img
+        src="maty.jpg"
+        alt="foto editada"
+        width="260"
+        height="340"
+        class="foto"
+      />
+    </section>
+
+    <section id="acerca-de-mi">
+      <div class="about-card">
+        <h2 class="subtitulo mb-md">"Acerca de mi"</h2>
+
+        <p class="texto-sutil">
+          "Vivo en Comodoro Rivadavia y estoy desarrollando habilidades en
+          lenguajes de programacion y otras tecnologias para ofrecer servicios
+          como desarrollador web,mi objetivo es especializarme en codigo y
+          diseño de paginas web y aplicaciones moviles "
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="tarjeta-fina" id="comunicacion">
+        <h2 class="subtitulo-h2">Si Necesitas Comunicarte Conmigo</h2>
+        <ul>
+          <li>Mi Cel: 2975 171603</li>
+          <li>Mi Correo: fracassomatias@gmail.com</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="cotizador" class="tarjeta-fina">
+      <h2>Cotiza tu Proyecto Web</h2>
+      <p>¿cuantas paginas precisa tu proyecto?</p>
+      <div class="flex gap-2">
+        <input type="number" id="input-paginas" min="1" placeholder="ej:3" />
+        <button id="btn-cotizar">Cotizar</button>
+      </div>
+      <p id="resultado-cotizar"></p>
+    </section>
+
+    <section id="habilidades" class="tarjeta-fina">
+      <h2>Mis Habilidades</h2>
+      <ul id="lista-habilidades"></ul>
+    </section>
+
+    <section class="tarjeta-fina">
+      <h2>Mis Proyectos</h2>
+      <div id="lista-proyectos"></div>
+    </section>
+    <section>
+      <div class="tarjeta-fina">
+        <h2 class="subtitulo" id="redes">Mis Redes</h2>
+        <ul class="texto-sutil redes" id="lista-redes"></ul>
+      </div>
+    </section>
+
+    <button onclick="alert('futuro formulario')">contacto</button>
+    <footer>
+      <p>© 2026 Matias fracasso</p>
+      <p>portfolio personal de practicas</p>
+    </footer>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

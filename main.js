@@ -23,7 +23,7 @@ btnCotizar.addEventListener("click", function () {
   resultadoCotizar.innerText = `un sitio de ${paginas} pagina(s) te cuesta ${total} dolares`;
 });
 
-const habilidades = ["python", "javascript", "html", "css"];
+const habilidades = ["python", "javascript", "html", "css","Git/Github"];
 console.log(`todo lo que estoy aprendiendo ${habilidades}`);
 
 habilidades.forEach((habilidad) => {

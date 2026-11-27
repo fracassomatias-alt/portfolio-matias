@@ -21,9 +21,17 @@ btnCotizar.addEventListener("click", function () {
   const paginas = Number(inputPaginas.value);
   const total = paginas * precioBase;
   resultadoCotizar.innerText = `un sitio de ${paginas} pagina(s) te cuesta ${total} dolares`;
+
+  localStorage.setItem("paginas", paginas);
 });
 
-const habilidades = ["python", "javascript", "html", "css","Git/Github"];
+const paginasGuardadas = localStorage.getItem("paginas");
+if (paginasGuardadas !== null) {
+  inputPaginas.value = paginasGuardadas;
+  btnCotizar.click();
+};
+
+const habilidades = ["python", "javascript", "html", "css", "Git/Github"];
 console.log(`todo lo que estoy aprendiendo ${habilidades}`);
 
 habilidades.forEach((habilidad) => {
@@ -67,7 +75,14 @@ const redes = [
 
 const contenedorRedes = document.querySelector("#lista-redes");
 
-redes.forEach((red) => {
+const redesTexto = JSON.stringify(redes);
+localStorage.setItem("redes", redesTexto);
+
+const redesGuardadas = localStorage.getItem("redes");
+
+const redesJSON = JSON.parse(redesGuardadas);
+
+redesJSON.forEach((red) => {
   const itemLi = document.createElement("li");
   const itemA = document.createElement("a");
   itemA.textContent = red.titulo;
@@ -76,3 +91,5 @@ redes.forEach((red) => {
   itemA.classList.add("social");
   contenedorRedes.appendChild(itemLi);
 });
+
+JSON.parse('{"titulo":"instagram"}')

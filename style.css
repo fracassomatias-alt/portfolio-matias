@@ -26,6 +26,7 @@ body {
 }
 
 .nav-titulo {
+  color: #414141;
   border-radius: 15px;
   padding: 20px 40px;
   background-color: hsl(10, 6%, 85%);
@@ -181,3 +182,19 @@ button {
   border-radius: 80px;
   padding: 10px;
 }
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0rem 0rem 1rem 0rem;
+}
+
+.primate {
+ width: 90px;
+  height: auto;
+  opacity: 0.80;
+  flex-shrink: 0;
+}
+

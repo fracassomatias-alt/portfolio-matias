@@ -192,9 +192,9 @@ footer {
 }
 
 .primate {
- width: 90px;
+ width: 170px;
   height: auto;
-  opacity: 0.80;
+  opacity: 100;
   flex-shrink: 0;
 }
 

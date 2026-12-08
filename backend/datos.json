@@ -1,5 +1,17 @@
 {
-  "habilidades": ["python", "javascript", "html", "css", "Git/Github"],
-
-  "proyectos": ["mi portfolio", "proyecto s-89", "clinica"]
+  "habilidades": [
+    "python",
+    "javascript",
+    "html",
+    "css",
+    "Git/Github",
+    "python",
+    "node",
+    "x"
+  ],
+  "proyectos": [
+    "mi portfolio",
+    "proyecto s-89",
+    "clinica"
+  ]
 }

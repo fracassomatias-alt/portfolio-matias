@@ -21,6 +21,11 @@ const server = http.createServer((req, res) => {
     datos.habilidades.push(nuevaHabilidad);
     fs.writeFileSync(rutaDatos, JSON.stringify(datos, null, 2));
     respuesta = datos.habilidades;
+  } else if (req.url.startsWith("/proyectos/agregar/")) {
+    const nuevoProyecto = decodeURIComponent(req.url.split("/")[3]);
+    datos.proyectos.push(nuevoProyecto);
+    fs.writeFileSync(rutaDatos, JSON.stringify(datos, null, 2));
+    respuesta = datos.proyectos;
   } else {
     res.statusCode = 404;
     respuesta = { error: "ruta no encontrada" };

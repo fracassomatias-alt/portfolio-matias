@@ -159,6 +159,11 @@ ul {
   backdrop-filter: blur(4px);
 }
 
+.redes .social i {
+  margin-right: 8px;
+  font-size: 1.2rem;
+}
+
 .social {
   color: hsl(240, 1%, 17%);
   text-decoration: none;

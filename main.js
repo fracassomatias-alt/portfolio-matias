@@ -85,10 +85,16 @@ const redesJSON = JSON.parse(redesGuardadas);
 redesJSON.forEach((red) => {
   const itemLi = document.createElement("li");
   const itemA = document.createElement("a");
-  itemA.textContent = red.titulo;
+  const icono = document.createElement("i");
+
+  icono.className = `fa-brands fa-${red.titulo}`;
+
+  itemA.appendChild(icono);
+  itemA.append(` ${red.titulo}`);
   itemA.setAttribute("href", `https://${red.enlace}`);
-  itemLi.appendChild(itemA);
+
   itemA.classList.add("social");
+  itemLi.appendChild(itemA);
   contenedorRedes.appendChild(itemLi);
 });
 

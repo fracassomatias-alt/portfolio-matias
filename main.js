@@ -29,22 +29,26 @@ const paginasGuardadas = localStorage.getItem("paginas");
 if (paginasGuardadas !== null) {
   inputPaginas.value = paginasGuardadas;
   btnCotizar.click();
-};
-
-const habilidades = ["python", "javascript", "html", "css", "Git/Github"];
-console.log(`todo lo que estoy aprendiendo ${habilidades}`);
-
-habilidades.forEach((habilidad) => {
-  console.log(habilidad);
-});
+}
 
 const contenedorHabilidades = document.querySelector("#lista-habilidades");
-habilidades.forEach((habilidad) => {
-  const itemLi = document.createElement("li");
-  itemLi.textContent = habilidad;
-  itemLi.classList.add("habilidad");
-  contenedorHabilidades.appendChild(itemLi);
-});
+fetch("https://portfolio-matias-nine.vercel.app/api/habilidades")
+  .then((res) => {
+    console.log("respuesta del servidor");
+    return res.json();
+  })
+  .then((habilidades) => {
+    console.log(habilidades);
+    habilidades.forEach((habilidad) => {
+      const itemLi = document.createElement("li");
+      itemLi.textContent = habilidad;
+      itemLi.classList.add("habilidad");
+      contenedorHabilidades.appendChild(itemLi);
+    });
+  });
+
+console.log("DESPUES DEL FETCH");
+
 
 const proyectos = [
   { titulo: "Mi Portfolio", descripcion: "Proyecto de aprendizaje" },
@@ -98,4 +102,4 @@ redesJSON.forEach((red) => {
   contenedorRedes.appendChild(itemLi);
 });
 
-JSON.parse('{"titulo":"instagram"}')
+JSON.parse('{"titulo":"instagram"}');
